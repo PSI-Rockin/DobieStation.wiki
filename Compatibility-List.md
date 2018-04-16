@@ -5,7 +5,7 @@ Compatibility ratings:
 * Boots - Able to display meaningful graphical output (e.g. loading screens, memory card dialogs).
 * Nothing - The game crashes the emulator without booting or displays no graphical output.
 
-DobieStation's compatibility with commercial games as of April 4, 2018:
+DobieStation's compatibility with commercial games as of April 16, 2018:
 
 Game|Rating|Comments
 ----|------|--------
