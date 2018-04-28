@@ -5,9 +5,10 @@ Compatibility ratings:
 * Boots - Able to display meaningful graphical output (e.g. loading screens, memory card dialogs).
 * Nothing - The game crashes the emulator without booting or displays no graphical output.
 
-DobieStation's compatibility with commercial games as of April 16, 2018:
+DobieStation's compatibility with commercial games as of April 28, 2018:
 
 Game|Rating|Comments
 ----|------|--------
-Disgaea: Hour of Darkness|Boots|Stuck on loading screen
-Mortal Kombat: Deadly Alliance|Boots|Stuck on loading screen
+Atelier Iris: Eternal Mana|Boots|Reaches memory card screen, but textures are overwritten
+Disgaea: Hour of Darkness|Boots|Displays memory card screen.
+Mortal Kombat: Deadly Alliance|Boots|Displays loading screen, crashes on invalid IOP COP instruction
